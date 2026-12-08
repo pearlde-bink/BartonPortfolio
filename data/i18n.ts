@@ -111,10 +111,10 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: '日本の顧客',
     vi: 'Khách hàng Nhật Bản',
   },
-  'NEM Game AI & gaming engagement coordinated through delivery and expansion.':
+  'Idle Game AI & gaming engagement coordinated through delivery and expansion.':
     {
-      ja: 'NEM GameのAI・ゲーム案件を、納品から拡張フェーズまで調整。',
-      vi: 'Điều phối dự án AI & game của NEM Game từ triển khai đến mở rộng.',
+      ja: 'Idle GameのAI・ゲーム案件を、納品から拡張フェーズまで調整。',
+      vi: 'Điều phối dự án AI & game của Idle Game từ triển khai đến mở rộng.',
     },
   'Global Markets': {
     ja: 'グローバル市場',
@@ -242,23 +242,23 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: '2025年9月～2026年11月',
     vi: '09/2025 – 11/2026',
   },
-  'International Client & NEM Game': {
-    ja: '海外顧客とNEM Game',
-    vi: 'Khách hàng quốc tế & NEM Game',
+  'International Client & Idle Game': {
+    ja: '海外顧客とIdle Game',
+    vi: 'Khách hàng quốc tế & Idle Game',
   },
-  'Managed client relationships across the US, Japan, Singapore, Hong Kong, Indonesia, UAE, and Australia. Served as primary account and project coordination contact for **NEM Game (Japan, $147,000+)**, aligning client expectations with delivery teams and supporting follow-on phases.':
+  'Managed client relationships across the US, Japan, Singapore, Hong Kong, Indonesia, UAE, and Australia. Served as primary account and project coordination contact for **Idle Game (Japan, $147,000+)**, aligning client expectations with delivery teams and supporting follow-on phases.':
     {
-      ja: '米国、日本、シンガポール、香港、インドネシア、UAE、豪州の顧客対応を担当。**NEM Game（日本、147,000米ドル以上）**ではアカウント管理・プロジェクト調整の主担当として、顧客の期待と開発チームを調整し、後続フェーズを支援。',
-      vi: 'Quản lý quan hệ khách hàng tại Mỹ, Nhật Bản, Singapore, Hồng Kông, Indonesia, UAE và Úc. Là đầu mối chính về tài khoản và điều phối dự án cho **NEM Game (Nhật Bản, hơn 147.000 USD)**, thống nhất kỳ vọng của khách hàng với đội triển khai và hỗ trợ các giai đoạn tiếp theo.',
+      ja: '米国、日本、シンガポール、香港、インドネシア、UAE、豪州の顧客対応を担当。**Idle Game（日本、147,000米ドル以上）**ではアカウント管理・プロジェクト調整の主担当として、顧客の期待と開発チームを調整し、後続フェーズを支援。',
+      vi: 'Quản lý quan hệ khách hàng tại Mỹ, Nhật Bản, Singapore, Hồng Kông, Indonesia, UAE và Úc. Là đầu mối chính về tài khoản và điều phối dự án cho **Idle Game (Nhật Bản, hơn 147.000 USD)**, thống nhất kỳ vọng của khách hàng với đội triển khai và hỗ trợ các giai đoạn tiếp theo.',
     },
-  'HMNS Contracts, Ops & Internal AI Bot': {
-    ja: 'HMNSの契約・業務と社内AIボット',
-    vi: 'Hợp đồng HMNS, vận hành & bot AI nội bộ',
+  'Fragrance Brand Contracts, Ops & Internal AI Bot': {
+    ja: 'Fragrance Brandの契約・業務と社内AIボット',
+    vi: 'Hợp đồng Fragrance Brand, vận hành & bot AI nội bộ',
   },
-  'Coordinated commercial terms, Singapore law/SIAC arbitration, and Indonesian COR tax documentation for **HMNS (~$10,000)**. Supported feasibility, proposals, and NDAs, and built an **internal AI chatbot** to retrieve service offerings and case studies faster.':
+  'Coordinated commercial terms, Singapore law/SIAC arbitration, and Indonesian COR tax documentation for **Fragrance Brand (~$10,000)**. Supported feasibility, proposals, and NDAs, and built an **internal AI chatbot** to retrieve service offerings and case studies faster.':
     {
-      ja: '**HMNS（約10,000米ドル）**の商務条件、シンガポール法・SIAC仲裁、インドネシアのCOR税務書類を調整。実現可能性の検討、提案書、NDAを支援し、サービス内容と事例を素早く検索できる**社内AIチャットボット**を構築。',
-      vi: 'Điều phối điều khoản thương mại, luật Singapore/trọng tài SIAC và hồ sơ thuế COR của Indonesia cho **HMNS (~10.000 USD)**. Hỗ trợ đánh giá khả thi, đề xuất và NDA; xây dựng **chatbot AI nội bộ** giúp tra cứu dịch vụ và case study nhanh hơn.',
+      ja: '**Fragrance Brand（約10,000米ドル）**の商務条件、シンガポール法・SIAC仲裁、インドネシアのCOR税務書類を調整。実現可能性の検討、提案書、NDAを支援し、サービス内容と事例を素早く検索できる**社内AIチャットボット**を構築。',
+      vi: 'Điều phối điều khoản thương mại, luật Singapore/trọng tài SIAC và hồ sơ thuế COR của Indonesia cho **Hãng nước hoa (~10.000 USD)**. Hỗ trợ đánh giá khả thi, đề xuất và NDA; xây dựng **chatbot AI nội bộ** giúp tra cứu dịch vụ và case study nhanh hơn.',
     },
   'Global Market Research & Outreach': {
     ja: '海外市場調査とアウトリーチ',
@@ -769,10 +769,10 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: 'エコシステム協業とビルダー活動',
     vi: 'Hợp tác hệ sinh thái & sáng kiến builder',
   },
-  'Engagement within the Superteam Vietnam ecosystem around Web3 builders, projects, and community initiatives.':
+  'Engagement within the Solana hub ecosystem around Web3 builders, projects, and community initiatives.':
     {
-      ja: 'Superteam Vietnamエコシステムにおける、Web3ビルダー、プロジェクト、コミュニティ活動への参加。',
-      vi: 'Tham gia hệ sinh thái Superteam Vietnam cùng các builder, dự án và hoạt động cộng đồng Web3.',
+      ja: 'Solana hubエコシステムにおける、Web3ビルダー、プロジェクト、コミュニティ活動への参加。',
+      vi: 'Tham gia hệ sinh thái Solana hub cùng các builder, dự án và hoạt động cộng đồng Web3.',
     },
   'Connected with builders, ecosystem initiatives, and Web3 product ideas across Vietnam.':
     {
@@ -895,10 +895,10 @@ export const content: Record<string, { ja: string; vi: string }> = {
       ja: '下の分野を選ぶと、SotaTek・AHT Tech・Bytesoftでの関連業務が強調表示されます。',
       vi: 'Chọn một mảng bên dưới để làm nổi bật công việc liên quan tại SotaTek, AHT Tech và Bytesoft.',
     },
-  'NEM Game and HMNS are highlighted below as featured case studies, alongside DKatalis, Pokemon Website, TRAVL, Superteam Vietnam, and CertiK. Select any project to open its dedicated subpage.':
+  'Idle Game and Fragrance Brand are highlighted below as featured case studies, alongside Fintech Company, Pokemon Website, Tourism Platform, Solana hub, and Web3 Cybersecurity. Select any project to open its dedicated subpage.':
     {
-      ja: 'NEM GameとHMNSを注目事例として紹介し、DKatalis、Pokemon Website、TRAVL、Superteam Vietnam、CertiKも掲載しています。各プロジェクトを選ぶと詳細ページが開きます。',
-      vi: 'NEM Game và HMNS là hai case study tiêu biểu, bên cạnh DKatalis, Pokemon Website, TRAVL, Superteam Vietnam và CertiK. Chọn một dự án để mở trang chi tiết.',
+      ja: 'Idle GameとFragrance Brandを注目事例として紹介し、Fintech Company、Pokemon Website、Tourism Platform、Solana hub、Web3 Cybersecurityも掲載しています。各プロジェクトを選ぶと詳細ページが開きます。',
+      vi: 'Idle Game và Fragrance Brand là hai case study tiêu biểu, bên cạnh Công ty Fintech, Pokemon Website, Tourism Platform, Solana hub và Web3 Cybersecurity. Chọn một dự án để mở trang chi tiết.',
     },
   'Open Project Page': {
     ja: '詳細を見る',

@@ -37,9 +37,10 @@ export default function Projects() {
           </h2>
           <p className="text-base text-muted leading-relaxed">
             <Tr>
-              NEM Game and HMNS are highlighted below as featured case studies,
-              alongside DKatalis, Pokemon Website, TRAVL, Superteam Vietnam, and
-              CertiK. Select any project to open its dedicated subpage.
+              Idle Game and Fragrance Brand are highlighted below as featured
+              case studies, alongside Fintech Company, Pokemon Website, Tourism
+              Platform, Solana hub, and Web3 Cybersecurity. Select any project
+              to open its dedicated subpage.
             </Tr>
           </p>
         </div>
