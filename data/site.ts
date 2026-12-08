@@ -5,7 +5,6 @@ export const site = {
   fullName: 'Nguyen Ngoc Tuan Binh',
   email: 'tuanbinhnguyenngoc@gmail.com',
   linkedin: 'https://linkedin.com/in/nntuanbinh/',
-  // Ảnh chân dung: đặt file vào thư mục public/
   portrait: '/images/Avt.jpg',
 };
 
@@ -51,7 +50,7 @@ export const contacts = [
     badge: 'Telegram',
     tone: 'bg-mist',
     title: 'Telegram',
-    detail: '@bartonsotatek',
+    detail: '@bartonnguyen',
     href: 'https://t.me/+84975604770',
   },
 ];
