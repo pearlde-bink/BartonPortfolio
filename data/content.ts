@@ -22,8 +22,8 @@ export const metrics = [
   {
     badge: 'IT Foundation',
     tone: 'bg-mist',
-    value: 'PTIT B.Sc.',
-    text: 'Bachelor’s in Information Technology (3.07/4.0 GPA) plus web & blockchain dev.',
+    value: 'PTIT B.Eng.',
+    text: 'Bachelor of Engineering in Information Technology (3.07/4.0 GPA) plus web & blockchain dev.',
   },
 ];
 

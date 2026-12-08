@@ -1,7 +1,7 @@
-import { T } from "./Language";
-import Link from "next/link";
-import { contacts, site } from "@/data/site";
-import { CopyEmailButton } from "./CopyEmail";
+import { T, Tr } from './Language';
+import Link from 'next/link';
+import { contacts, site } from '@/data/site';
+import { CopyEmailButton } from './CopyEmail';
 
 export default function Footer() {
   return (
@@ -12,13 +12,15 @@ export default function Footer() {
             <span className="inline-block px-3 py-1 rounded-md text-xs font-semibold text-ink bg-sand mb-3">
               <T k="contactTag" />
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight"><T k="contactTitle" /></h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
+              <T k="contactTitle" />
+            </h2>
             <p className="text-sm text-muted mt-1.5">
-              {site.fullName} &bull; Hanoi, Vietnam &bull; {site.email}
+              {site.fullName} &bull; <Tr>Hanoi, Vietnam</Tr> &bull; {site.email}
             </p>
           </div>
           <CopyEmailButton className="self-start md:self-auto px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-accentBtn hover:bg-accentHover transition-colors cursor-pointer no-print">
-            Copy Email Address
+            <Tr>Copy Email Address</Tr>
           </CopyEmailButton>
         </div>
 
@@ -27,15 +29,23 @@ export default function Footer() {
             <a
               key={c.badge}
               href={c.href}
-              {...(c.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              {...(c.href.startsWith('http')
+                ? { target: '_blank', rel: 'noopener noreferrer' }
+                : {})}
               className="editorial-card rounded-xl bg-paper border border-line p-5 flex flex-col justify-between"
             >
-              <span className={`inline-block self-start px-2.5 py-0.5 rounded text-xs font-semibold text-ink ${c.tone} mb-3`}>
+              <span
+                className={`inline-block self-start px-2.5 py-0.5 rounded text-xs font-semibold text-ink ${c.tone} mb-3`}
+              >
                 {c.badge}
               </span>
               <div>
-                <div className="text-sm font-bold text-ink">{c.title}</div>
-                <div className="text-xs text-muted truncate mt-1">{c.detail}</div>
+                <div className="text-sm font-bold text-ink">
+                  <Tr>{c.title}</Tr>
+                </div>
+                <div className="text-xs text-muted truncate mt-1">
+                  {c.detail}
+                </div>
               </div>
             </a>
           ))}
@@ -46,7 +56,7 @@ export default function Footer() {
             &copy; 2026 {site.name} ({site.fullName})
           </span>
           <Link href="/#top" className="font-semibold text-ink hover:underline">
-            Back to Top
+            <Tr>Back to Top</Tr>
           </Link>
         </div>
       </div>

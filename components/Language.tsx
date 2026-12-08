@@ -1,23 +1,26 @@
-"use client";
+'use client';
 
-import { createContext, useContext, useEffect, useState } from "react";
-import { dictionaries, type Lang, type TextKey } from "@/data/i18n";
+import { createContext, useContext, useEffect, useState } from 'react';
+import { content, dictionaries, type Lang, type TextKey } from '@/data/i18n';
 
-const STORAGE_KEY = "portfolio-lang";
+const STORAGE_KEY = 'portfolio-lang';
 
-const LanguageContext = createContext<{ lang: Lang; setLang: (lang: Lang) => void }>({
-  lang: "en",
+const LanguageContext = createContext<{
+  lang: Lang;
+  setLang: (lang: Lang) => void;
+}>({
+  lang: 'en',
   setLang: () => {},
 });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setState] = useState<Lang>("en");
+  const [lang, setState] = useState<Lang>('en');
 
   // Đọc lựa chọn cũ sau khi trang tải, để HTML phía server luôn khớp
   useEffect(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "ja" || saved === "vi") setState(saved);
+      if (saved === 'ja' || saved === 'vi') setState(saved);
     } catch {}
   }, []);
 
@@ -32,13 +35,29 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     } catch {}
   };
 
-  return <LanguageContext.Provider value={{ lang, setLang }}>{children}</LanguageContext.Provider>;
+  return (
+    <LanguageContext.Provider value={{ lang, setLang }}>
+      {children}
+    </LanguageContext.Provider>
+  );
 }
 
 /** Hiển thị một chuỗi theo ngôn ngữ đang chọn */
 export function T({ k }: { k: TextKey }) {
   const { lang } = useContext(LanguageContext);
   return <>{dictionaries[lang][k]}</>;
+}
+
+/** Dịch một câu nội dung; chưa có bản dịch thì giữ tiếng Anh */
+export function useTr() {
+  const { lang } = useContext(LanguageContext);
+  return (text: string) =>
+    lang === 'en' ? text : (content[text]?.[lang] ?? text);
+}
+
+export function Tr({ children }: { children?: string }) {
+  const tr = useTr();
+  return <>{children ? tr(children) : null}</>;
 }
 
 export function LanguageSwitcher({ buttonClass }: { buttonClass: string }) {
@@ -49,14 +68,14 @@ export function LanguageSwitcher({ buttonClass }: { buttonClass: string }) {
       role="group"
       aria-label="Language Switcher"
     >
-      {(["en", "ja", "vi"] as const).map((code) => (
+      {(['en', 'ja', 'vi'] as const).map((code) => (
         <button
           key={code}
           type="button"
           aria-pressed={lang === code}
           onClick={() => setLang(code)}
           className={`${buttonClass} rounded-md transition-colors cursor-pointer ${
-            lang === code ? "bg-ink text-white" : "text-muted hover:text-ink"
+            lang === code ? 'bg-ink text-white' : 'text-muted hover:text-ink'
           }`}
         >
           {code.toUpperCase()}
