@@ -110,7 +110,7 @@ export default function TechPtit() {
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl border border-line p-7 sm:p-9">
+        {/* <div className="bg-white rounded-2xl border border-line p-7 sm:p-9">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
             <div>
               <h3 className="text-lg sm:text-xl font-bold text-ink">
@@ -167,7 +167,7 @@ export default function TechPtit() {
               independently built or owned.
             </Tr>
           </p>
-        </div>
+        </div> */}
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 mt-10">
           <div className="bg-white rounded-2xl border border-line p-7">
