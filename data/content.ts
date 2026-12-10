@@ -45,7 +45,7 @@ export const pillars = [
     title: 'IT Degree, Dev Exposure & AI',
     text: 'Grounded in a PTIT Information Technology degree, foundational web and blockchain development at Bytesoft, and practical AI tooling.',
     points: [
-      'B.Sc. in Information Technology (PTIT, 2021–2025)',
+      'B.Eng in Information Technology (PTIT, 2021–2026)',
       'Foundational website & blockchain development at Bytesoft',
       'Internal AI chatbot for knowledge retrieval & research speed',
     ],
@@ -71,7 +71,7 @@ export const experiences = [
       tone: 'bg-mist',
     },
     role: 'Business Development Executive',
-    period: 'Sep 2025 – Nov 2026',
+    period: 'Sep 2025 – Dec 2026',
     items: [
       {
         areas: ['project', 'commercial'],
@@ -103,7 +103,7 @@ export const experiences = [
     company: 'AHT Tech',
     note: null,
     role: 'Business Development Specialist',
-    period: 'May 2025 – Aug 2025',
+    period: 'May 2025 – Sep 2025',
     items: [
       {
         areas: ['tech', 'commercial'],
@@ -126,7 +126,7 @@ export const experiences = [
       tone: 'bg-sage',
     },
     role: 'Junior Business Development & Web / Blockchain Developer',
-    period: 'Aug 2024 – Sep 2024',
+    period: 'Feb 2022 – Apr 2025',
     items: [
       {
         areas: ['tech'],
@@ -148,7 +148,7 @@ export const projectCards = [
   {
     slug: 'idle-game',
     // "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=75",
-    image: '/images/Nemgame.jpg',
+    image: '/images/game.webp',
     alt: 'Gaming and digital technology studio workspace',
     title: 'Idle Game',
     badge: 'Featured Case Study • Japan',
@@ -161,7 +161,7 @@ export const projectCards = [
   },
   {
     slug: 'fragrance-brand',
-    image: '/images/hmns.jpg',
+    image: '/images/fragrance.jpg',
     alt: 'Commercial contract review and international business coordination',
     title: 'Fragrance Brand',
     badge: 'Featured Case Study • Indonesia',

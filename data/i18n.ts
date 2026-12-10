@@ -84,7 +84,7 @@ export const dictionaries: Record<Lang, Record<TextKey, string>> = {
     heroTitle:
       'Chuyên gia Kinh doanh & Công nghệ với Kinh nghiệm Quản lý Dự án và Khách hàng Quốc tế.',
     heroDesc:
-      'Kết hợp bằng Cử nhân Công nghệ Thông tin tại PTIT, kinh nghiệm thực tế về phát triển web và blockchain, cùng năng lực điều phối thương mại xuyên biên giới tại Nhật Bản, Mỹ, Singapore, Hồng Kông, Indonesia, UAE và Úc.',
+      'Kết hợp bằng Kĩ sư Công nghệ Thông tin tại PTIT, kinh nghiệm thực tế về phát triển web và blockchain, cùng năng lực điều phối thương mại xuyên biên giới tại Nhật Bản, Mỹ, Singapore, Hồng Kông, Indonesia, UAE và Úc.',
     heroCtaPrimary: 'Xem Dự án Tiêu biểu',
     heroCtaSecondary: 'Liên hệ ngay',
     portraitRole: 'Hà Nội, Việt Nam',
@@ -147,13 +147,13 @@ export const content: Record<string, { ja: string; vi: string }> = {
     vi: 'Nền tảng CNTT',
   },
   'PTIT B.Eng.': {
-    ja: 'PTIT 学士',
-    vi: 'Cử nhân PTIT',
+    ja: 'PTIT エンジニア',
+    vi: 'Kĩ sư PTIT',
   },
   'Bachelor of Engineering in Information Technology (3.07/4.0 GPA) plus web & blockchain dev.':
     {
       ja: '情報技術の学士号（GPA 3.07/4.0）と、Web・ブロックチェーン開発の経験。',
-      vi: 'Cử nhân Công nghệ Thông tin (GPA 3.07/4.0), cùng kinh nghiệm phát triển web & blockchain.',
+      vi: 'Kĩ sư Công nghệ Thông tin (GPA 3.07/4.0), cùng kinh nghiệm phát triển web & blockchain.',
     },
   Business: {
     ja: 'ビジネス',
@@ -186,16 +186,16 @@ export const content: Record<string, { ja: string; vi: string }> = {
   },
   'IT Degree, Dev Exposure & AI': {
     ja: 'IT学位、開発経験、AI',
-    vi: 'Bằng CNTT, kinh nghiệm lập trình & AI',
+    vi: 'Bằng Kĩ sư CNTT, kinh nghiệm lập trình & AI',
   },
   'Grounded in a PTIT Information Technology degree, foundational web and blockchain development at Bytesoft, and practical AI tooling.':
     {
       ja: 'PTITの情報技術学位、Bytesoftでの基礎的なWeb・ブロックチェーン開発、実践的なAI活用が基盤。',
       vi: 'Nền tảng từ bằng Công nghệ Thông tin tại PTIT, công việc phát triển web và blockchain cơ bản tại Bytesoft và ứng dụng công cụ AI thực tế.',
     },
-  'B.Sc. in Information Technology (PTIT, 2021–2025)': {
-    ja: '情報技術学士（PTIT、2021～2025年）',
-    vi: 'Cử nhân Công nghệ Thông tin (PTIT, 2021–2025)',
+  'B.Eng in Information Technology (PTIT, 2021–2026)': {
+    ja: ' 情報技術エンジニア（PTIT、2021～2026年）',
+    vi: 'Kỹ sư Công nghệ Thông tin (PTIT, 2021–2026)',
   },
   'Foundational website & blockchain development at Bytesoft': {
     ja: 'BytesoftでのWebサイト・ブロックチェーン開発の基礎実務',
@@ -238,9 +238,9 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: '事業開発担当',
     vi: 'Chuyên viên Phát triển Kinh doanh',
   },
-  'Sep 2025 – Nov 2026': {
-    ja: '2025年9月～2026年11月',
-    vi: '09/2025 – 11/2026',
+  'Sep 2025 – Dec 2026': {
+    ja: '2025年9月～2026年12月',
+    vi: '09/2025 – 12/2026',
   },
   'International Client & Idle Game': {
     ja: '海外顧客とIdle Game',
@@ -282,9 +282,9 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: '事業開発スペシャリスト',
     vi: 'Chuyên viên Phát triển Kinh doanh',
   },
-  'May 2025 – Aug 2025': {
-    ja: '2025年5月～8月',
-    vi: '05/2025 – 08/2025',
+  'May 2025 – Sep 2025': {
+    ja: '2025年5月～9月',
+    vi: '05/2025 – 09/2025',
   },
   'AI Enrichment & Research Speed': {
     ja: 'AIによる情報拡充と調査の高速化',
@@ -312,9 +312,9 @@ export const content: Record<string, { ja: string; vi: string }> = {
     ja: 'ジュニア事業開発兼Web・ブロックチェーン開発者',
     vi: 'Junior Business Development & Lập trình viên Web / Blockchain',
   },
-  'Aug 2024 – Sep 2024': {
-    ja: '2024年8月～9月',
-    vi: '08/2024 – 09/2024',
+  'Feb 2022 – Apr 2025': {
+    ja: '2022年2月～4月',
+    vi: '02/2022 – 04/2025',
   },
   'Foundational Web & Blockchain Development': {
     ja: 'Web・ブロックチェーン開発の基礎',
