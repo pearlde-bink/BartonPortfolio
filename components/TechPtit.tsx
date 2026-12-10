@@ -68,10 +68,7 @@ export default function TechPtit() {
                 </Tr>
               </h3>
               <p className="text-sm font-semibold text-muted mb-4">
-                <Tr>
-                  Bachelor of Engineering in Information Technology &bull; GPA:
-                  3.07 / 4.0
-                </Tr>
+                <Tr>B.Eng. in Information Technology &bull; GPA: 3.07 / 4.0</Tr>
               </p>
               <p className="text-sm text-muted leading-relaxed mb-5">
                 <Tr>

@@ -60,6 +60,20 @@ export function Tr({ children }: { children?: string }) {
   return <>{children ? tr(children) : null}</>;
 }
 
+/** Dịch một đoạn dài và tách thành nhiều <p> theo dòng trống */
+export function Paras({ children }: { children: string }) {
+  const tr = useTr();
+  return (
+    <>
+      {tr(children)
+        .split('\n\n')
+        .map((text, i) => (
+          <p key={i}>{text}</p>
+        ))}
+    </>
+  );
+}
+
 export function LanguageSwitcher({ buttonClass }: { buttonClass: string }) {
   const { lang, setLang } = useContext(LanguageContext);
   return (

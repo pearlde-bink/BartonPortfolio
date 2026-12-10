@@ -1,4 +1,4 @@
-import { Tr } from '@/components/Language';
+import { Paras, Tr } from '@/components/Language';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -57,7 +57,7 @@ export default async function ProjectPage({ params }: Props) {
         <img
           src={project.image}
           alt={`${project.title} background`}
-          className="w-full h-56 sm:h-72 object-cover opacity-20"
+          className="w-full h-56 sm:h-72 object-cover opacity-45"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-paper/55 via-paper/85 to-paper" />
 
@@ -72,7 +72,7 @@ export default async function ProjectPage({ params }: Props) {
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-bold text-ink tracking-tight mb-4">
-            {project.title}
+            <Tr>{project.title}</Tr>
           </h1>
           <p className="text-base sm:text-lg text-muted max-w-3xl leading-relaxed">
             <Tr>{project.summary}</Tr>
@@ -107,9 +107,9 @@ export default async function ProjectPage({ params }: Props) {
               <h2 className="text-lg font-bold text-ink mb-3">
                 <Tr>Overview &amp; Context</Tr>
               </h2>
-              <p className="text-sm sm:text-base text-muted leading-relaxed">
-                <Tr>{project.overview}</Tr>
-              </p>
+              <div className="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                <Paras>{project.overview}</Paras>
+              </div>
             </div>
 
             <div className="bg-white rounded-2xl border border-line p-7 sm:p-8">
@@ -129,23 +129,11 @@ export default async function ProjectPage({ params }: Props) {
             </div>
 
             <div className="bg-white rounded-2xl border border-line p-7 sm:p-8">
-              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <h2 className="text-lg font-bold text-ink">
-                  <Tr>Outcomes &amp; Additional Notes</Tr>
-                </h2>
-                <span className="px-2.5 py-1 rounded-md text-xs font-semibold text-ink bg-sage border border-line">
-                  <Tr>Ready for Expansion</Tr>
-                </span>
-              </div>
-              <p className="text-sm sm:text-base text-muted leading-relaxed mb-5">
-                <Tr>{project.outcomes}</Tr>
-              </p>
-              <div className="rounded-xl bg-sand/70 border border-line p-4 text-sm text-muted leading-relaxed">
-                <Tr>
-                  Detailed project metrics, deliverables, architecture notes,
-                  and additional updates can be added directly into this section
-                  as your project archive grows.
-                </Tr>
+              <h2 className="text-lg font-bold text-ink mb-3">
+                <Tr>Outcomes &amp; Additional Notes</Tr>
+              </h2>
+              <div className="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                <Paras>{project.outcomes}</Paras>
               </div>
             </div>
           </div>
@@ -185,7 +173,9 @@ export default async function ProjectPage({ params }: Props) {
                           : 'text-muted hover:text-ink hover:bg-paper'
                       }`}
                     >
-                      <span>{item.title}</span>
+                      <span>
+                        <Tr>{item.title}</Tr>
+                      </span>
                       <span>{active ? <Tr>Viewing</Tr> : '→'}</span>
                     </Link>
                   );

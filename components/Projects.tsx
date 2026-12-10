@@ -37,10 +37,9 @@ export default function Projects() {
           </h2>
           <p className="text-base text-muted leading-relaxed">
             <Tr>
-              Idle Game and Fragrance Brand are highlighted below as featured
-              case studies, alongside Fintech Company, Pokemon Website, Tourism
-              Platform, Solana hub, and Web3 Cybersecurity. Select any project
-              to open its dedicated subpage.
+              {
+                'Idle Game and Fragrance Brand are highlighted below as featured case studies, alongside Fintech Company, TCG Data & Portfolio Platform, Tourism & Social Travel Platform, Solana Ecosystem Partnership, and Web3 Cybersecurity Expansion. Select any project to open its dedicated subpage.'
+              }
             </Tr>
           </p>
         </div>
@@ -55,7 +54,7 @@ export default function Projects() {
                 onClick={saveScroll}
                 className="editorial-card group relative overflow-hidden rounded-2xl border border-line bg-white flex flex-col justify-between min-h-[340px]"
               >
-                <CardImage card={card} opacity="opacity-15" />
+                <CardImage card={card} opacity="opacity-25" />
                 <div className="relative z-10 p-7 sm:p-9 h-full flex flex-col justify-between">
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
@@ -69,7 +68,7 @@ export default function Projects() {
                       </span>
                     </div>
                     <h3 className="text-2xl font-bold text-ink mb-1.5">
-                      {card.title}
+                      <Tr>{card.title}</Tr>
                     </h3>
                     <p className="text-sm font-semibold text-muted mb-4">
                       <Tr>{card.subtitle}</Tr>
@@ -104,7 +103,7 @@ export default function Projects() {
                 onClick={saveScroll}
                 className="editorial-card group relative overflow-hidden rounded-2xl border border-line bg-paper flex flex-col justify-between min-h-[250px]"
               >
-                <CardImage card={card} opacity="opacity-10" />
+                <CardImage card={card} opacity="opacity-15" />
                 <div className="relative z-10 p-6 h-full flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-3">
@@ -115,7 +114,7 @@ export default function Projects() {
                       </span>
                     </div>
                     <h3 className="text-lg font-bold text-ink mb-2">
-                      {card.title}
+                      <Tr>{card.title}</Tr>
                     </h3>
                     <p className="text-sm text-muted leading-relaxed">
                       <Tr>{card.text}</Tr>
