@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ScrollProgress';
 import { CopyEmailProvider } from '@/components/CopyEmail';
 import { LanguageProvider } from '@/components/Language';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   title: 'Barton Nguyen (Tuan Binh) - Business & Technology Professional',
